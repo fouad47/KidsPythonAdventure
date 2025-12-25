@@ -1,0 +1,18 @@
+# Chapter 17: Multithreading
+
+Hello, Multi-Tasker! 🎭
+
+Have you ever tried to pat your head and rub your tummy at the same time? It's hard! 
+But computers can do many things at once. This is called **Multithreading**.
+
+Imagine you are playing a game. 
+- One part of the computer is playing the **Music**.
+- At the same time, another part is moving the **Player**.
+
+If the computer did one thing at a time, the music would stop every time you moved!
+
+Let's see how Robo-Pal plays music while he dances!
+
+---
+### How to run the code:
+Type: `python game_music_movement.py`

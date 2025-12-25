@@ -1,0 +1,19 @@
+# Chapter 6: Encapsulation
+
+Hello, Secret Keeper! 🤫
+
+Imagine you have a **Secret Box**. Inside the box, you keep your diary or your favorite candy. 
+- You don't want just anyone to grab your candy.
+- If someone wants a candy, they have to ASK you politely, and you decide if you give it to them.
+
+In programming, we call this **Encapsulation**. 
+It means "hiding" the important stuff inside a class so nobody can mess it up by accident.
+
+### How we do it in Python:
+If we put an underscore `_` before a name (like `_secret`), it tells other programmers: "Hey! This is a secret! Don't touch it directly!"
+
+Let's see Robo-Pal's secret diary!
+
+---
+### How to run the code:
+Type: `python secret_box.py`

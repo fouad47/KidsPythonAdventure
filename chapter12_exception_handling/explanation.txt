@@ -1,0 +1,16 @@
+# Chapter 12: Exception Handling
+
+Hi, Mistake Fixer! 🛠️
+
+Nobody is perfect, not even computers! Sometimes things go wrong.
+- What if you ask the computer to divide by zero? (Ooops!)
+- What if you ask it to turn a word ("Banana") into a number? (Hmm, that's not right!)
+
+When a computer finds a mistake it doesn't understand, it gets scared and "crashes" (stops working).
+
+In Python, we use **Exceptions** to catch these mistakes politely. 
+It's like telling the computer: "**Try** to do this, but if you find a mistake, don't panic! Just do this **Except**ion part instead."
+
+---
+### How to run the code:
+Type: `python error_catcher.py`

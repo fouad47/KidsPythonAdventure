@@ -1,0 +1,25 @@
+# Chapter 19: Test Automation Basics
+
+Hello, Tiny Tester! 🕵️‍♀️
+
+Imagine you had to check 100 math problems every day. 
+Doing it by hand (**Manual Testing**) would take a long time, and you might get tired and make a mistake.
+
+But what if you built a **Robot** to check the homework for you? 
+The robot is:
+- **Fast**: It can check 100 problems in a second!
+- **Never Tired**: It doesn't need sleep or snacks.
+- **Repeatable**: It checks everything the SAME way every time.
+
+In programming, we call this **Automation Testing**. 
+We write code to check if our OTHER code is working correctly.
+
+### Testing Words:
+1. **Test Case**: A single thing to check (e.g., "Check if 2 + 2 = 4").
+2. **Expected Result**: What we WANT to happen (4).
+3. **Actual Result**: What really happens in the code.
+4. **Pass / Fail**: If the Actual result is the same as the Expected, the test **Passes**! ✅
+
+---
+### How to run the code:
+Type: `python calculator_test.py`

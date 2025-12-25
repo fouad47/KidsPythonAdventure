@@ -1,0 +1,19 @@
+# Chapter 8: Polymorphism
+
+Hi, Magic Maker! ✨
+
+The word "Polymorphism" sounds like a big scary dinosaur name, but it's actually very simple! 
+
+It means "Many Forms". 
+
+Imagine a toy with a big RED button.
+- If the toy is a **Robot**, the button makes it walk.
+- If the toy is a **Music Box**, the same button plays a song.
+
+The button is the same, but the **result** is different depending on what the toy is!
+
+In Python, we can have different classes that use the SAME function name, but do different things.
+
+---
+### How to run the code:
+Type: `python magic_buttons.py`

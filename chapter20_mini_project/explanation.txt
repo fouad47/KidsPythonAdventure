@@ -1,0 +1,22 @@
+# Chapter 20: Final Mini Project
+
+Congratulations, Junior Architect! 🏆
+
+You have learned EVERYTHING!
+- From **Variables** and **Loops**...
+- To **OOP (Classes, Objects, Inheritance)**...
+- To **Files** and **Testing**!
+
+For our final project, we are going to build a **Robot School Manager**.
+This project will use:
+1. **OOP**: Students and Teachers as objects.
+2. **Collections**: A list to store all students.
+3. **File Handling**: Save the school records to a file.
+4. **Exceptions**: Handle wrong inputs.
+5. **Testing**: Automated tests to make sure the school is running perfectly!
+
+You are now a real programmer. Go explore and build something amazing!
+
+---
+### How to run the code:
+Type: `python school_manager.py`

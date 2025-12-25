@@ -1,0 +1,14 @@
+# Chapter 11: Static and Constants
+
+Hello, Record Keeper! 📚
+
+Sometimes, we have information that belongs to **everyone** in the class, not just one student. 
+
+1. **Class Variable (Static)**: Imagine a classroom. Each student has their own name, but they ALL share the same `school_name`. If the school name changes, it changes for everyone!
+2. **Constant**: These are values that **NEVER** change. Like the number of wheels on a normal car (4) or the name of our project. In Python, we write constants in ALL CAPS so everyone knows: "Don't change this!"
+
+Let's look at Robo-Pal's School!
+
+---
+### How to run the code:
+Type: `python school_records.py`

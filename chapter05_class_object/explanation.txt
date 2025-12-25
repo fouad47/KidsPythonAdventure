@@ -1,0 +1,15 @@
+# Chapter 5: Class and Object
+
+Hi, Master Builder! 🏗️
+
+Have you ever played with LEGOs or models? Before you build a LEGO castle, there is a **Plan** or a manual. 
+
+In Python:
+1. **Class**: This is the **Blueprint** or the Plan. It tells the computer what a "Toy Car" should look like (color, speed) and what it can do (drive, beep).
+2. **Object**: This is the **Actual Toy**. You can build many fast cars or slow cars from the same Plan!
+
+Let's build a Toy Car Factory!
+
+---
+### How to run the code:
+Type: `python toy_car_factory.py`

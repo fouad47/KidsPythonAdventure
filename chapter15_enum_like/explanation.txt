@@ -1,0 +1,15 @@
+# Chapter 15: Enum Like Behavior
+
+Hello, Game Master! 🕹️
+
+Sometimes, we want to give someone a choice, but ONLY from a specific list. 
+
+Imagine you are setting the difficulty of a game. 
+- You could use a number (1, 2, 3).
+- But it's much better to use words like **EASY**, **MEDIUM**, and **HARD**.
+
+In Python, we use **Enums** (short for Enumerations). It's a way to create a list of fixed choices so you don't make a mistake (like typing "Eazy" instead of "Easy").
+
+---
+### How to run the code:
+Type: `python game_levels.py`

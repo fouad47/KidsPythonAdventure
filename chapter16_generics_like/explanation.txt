@@ -1,0 +1,14 @@
+# Chapter 16: Generics Like Idea
+
+Hi, Magic Box Designer! 🎁
+
+Imagine you have a **Magic Box**. 
+- Sometimes you want the box to hold a **Toy**.
+- Sometimes you want the box to hold a **Cookie**.
+- But you want the box to be SMART. You want it to say: "I am a box for Cookies only" or "I am a box for Toys only".
+
+In Python, we can use **Type Hints** and **Generics** to tell the computer what kind of things our classes and functions should work with. It makes our code much safer and easier to read!
+
+---
+### How to run the code:
+Type: `python magic_box.py`

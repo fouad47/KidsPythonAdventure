@@ -1,0 +1,24 @@
+# Chapter 13: Collections
+
+Hello, Toy Collector! 🧸
+
+When you have many toys, you don't just throw them on the floor (well, maybe you do, but it's hard to find them!). You use boxes and organizers.
+In Python, we have **Collections** to organize our data.
+
+### 1. The List (Your Toy Box)
+A list is a line of items. You can have the same toy twice, and they are in a specific order.
+- `["Car", "Robot", "Doll"]`
+
+### 2. The Dictionary (Your Sticker Book)
+A dictionary uses **Keys** to find **Values**. It's like a name tag on a box.
+- `{"Color": "Red", "Owner": "Robo-Pal"}`
+
+### 3. The Set (The Special Collection)
+A set is a collection where every item must be **Unique**. No duplicates allowed!
+- `{"Gold", "Silver", "Bronze"}`
+
+Let's see how Robo-Pal organizes his treasures!
+
+---
+### How to run the code:
+Type: `python toy_box.py`

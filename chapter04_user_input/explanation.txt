@@ -1,0 +1,17 @@
+# Chapter 4: User Input
+
+Hi there! 🎤
+
+Up until now, the computer was doing all the talking. But what if the computer wants to listen to **YOU**?
+
+In Python, we use the `input()` command. It's like giving the computer a microphone. It waits for you to type something and press the "Enter" key.
+
+### Converting Types:
+Important! Everything you type into the microphone comes in as **Text (String)**.
+If you want to tell the computer your age (a number), you have to tell Python: "Hey, treat this text like a number!" We do this using `int()`.
+
+Let's talk to Robo-Pal!
+
+---
+### How to run the code:
+Type: `python talk_to_robot.py`

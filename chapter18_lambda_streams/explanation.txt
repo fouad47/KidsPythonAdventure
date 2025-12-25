@@ -1,0 +1,16 @@
+# Chapter 18: Lambda and Streams
+
+Hi, Speed Coder! ⚡
+
+Sometimes, we want to write code that is very short and smart. 
+Imagine you have a big list of game scores, and you only want to see the ones that are higher than 50.
+
+1. **Lambda**: This is a "Mini Function". It's a tiny bit of code that does one small job. 
+2. **Filter**: This is like a sieve. It's used to pick out the things you want from a big pile.
+3. **Map**: This is like a magic wand that changes everything in a list at once!
+
+Let's see how Robo-Pal sorts his scores!
+
+---
+### How to run the code:
+Type: `python score_filter.py`

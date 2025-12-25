@@ -1,0 +1,23 @@
+# Chapter 2: Variables and Data Types
+
+Hi again! 🎮
+
+Imagine you are playing a game. The game needs to remember things like:
+- Your name.
+- Your score.
+- How many lives you have left.
+- If the game is over or not.
+
+In programming, we use **Variables** to remember things. A variable is like a little box with a label. You can put something inside the box and give it a name!
+
+### Different types of labels:
+1. **Integer (int)**: Whole numbers, like your age or score (10, 50, 100).
+2. **Float**: Numbers with dots, like the price of a toy ($5.50).
+3. **String**: Text, like your name or a secret message ("Robo-Pal").
+4. **Boolean (bool)**: Yes or No, True or False (like "Is the game on?").
+
+Let's see how Robo-Pal keeps track of his game score!
+
+---
+### How to run the code:
+Type: `python game_score.py`

@@ -1,0 +1,18 @@
+# Chapter 7: Inheritance
+
+Hello, Family Explorer! 👨‍👩‍👧‍👦
+
+Did you know that you might have the same eye color as your parents? Or maybe you are tall like your dad? In real life, we **inherit** things from our parents.
+
+In programming, **Inheritance** lets one class (the Child) get all the features of another class (the Parent).
+This is great because we don't have to write the same code twice!
+
+### Example:
+- **Parent**: Animal (can breathe and eat).
+- **Child**: Dog (inherits breathe and eat, but also adds "bark").
+
+Let's see the Animal Family!
+
+---
+### How to run the code:
+Type: `python animal_family.py`

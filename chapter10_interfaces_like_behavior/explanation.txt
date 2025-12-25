@@ -1,0 +1,17 @@
+# Chapter 10: Interface-like Behavior
+
+Hi, Game Designer! 🎮
+
+An **Interface** is like a **Rule Book**.
+Imagine you are making a new video game controller. 
+Every controller MUST have:
+- A button to JUMP.
+- A button to ATTACK.
+
+It doesn't matter if the controller is a keyboard, a mouse, or a joystick. They all MUST follow the same rules!
+
+In Python, we use Abstraction to create these "Rules" or "Interfaces". It's a way to make sure different things act in the same way.
+
+---
+### How to run the code:
+Type: `python game_controller.py`

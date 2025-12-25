@@ -1,0 +1,17 @@
+# Chapter 14: File Handling
+
+Hi, Librarian! 📖
+
+Usually, when you turn off the computer, the program forgets everything it did. That's sad! 
+But what if we want to save our game score so we can see it tomorrow?
+
+We use **Files**! 
+Imagine the computer has a big notebook called the "Hard Drive". We can:
+1. **Write**: Put new information in the notebook.
+2. **Read**: Look at what we wrote before.
+
+Let's save Robo-Pal's high score!
+
+---
+### How to run the code:
+Type: `python game_save.py`

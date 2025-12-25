@@ -1,0 +1,15 @@
+# Chapter 9: Abstraction
+
+Hello, Dreamer! ☁️
+
+Abstraction is like thinking about an **IDEA** before you know all the details. 
+
+Imagine I tell you: "Draw a Shape."
+- You know that a shape should have a way to calculate its size or area.
+- But you can't calculate the area until you know IF it is a circle, a square, or a triangle!
+
+In Python, an **Abstract Class** is an idea. You can't "build" it (create an object), but you can use it to make sure ALL shapes follow the same rules.
+
+---
+### How to run the code:
+Type: `python shape_idea.py`

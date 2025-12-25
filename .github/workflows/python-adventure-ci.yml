@@ -1,0 +1,47 @@
+name: Kids Python Adventure CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    env:
+      PYTHONIOENCODING: utf-8
+
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Python 3.10
+      uses: actions/setup-python@v3
+      with:
+        python-version: "3.10"
+        
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        # No heavy dependencies yet, but good for future
+        
+    - name: Verify Chapter 1
+      run: python chapter01_basics/robot_says_hello.py
+      
+    - name: Verify Chapter 2
+      run: python chapter02_variables/game_score.py
+      
+    - name: Verify Chapter 3
+      run: python chapter03_conditions_loops/game_logic.py
+      
+    - name: Verify Chapter 5 (OOP)
+      run: python chapter05_class_object/toy_car_factory.py
+      
+    - name: Verify Chapter 19 (Tests)
+      run: python chapter19_test_automation_basics/calculator_test.py
+      
+    - name: Verify Chapter 20 (Mini Project Tests) - Mocking Input
+      run: |
+        # We use a trick to send "0" to the input so the mini project finishes immediately
+        echo "0" | python chapter20_mini_project/school_manager.py

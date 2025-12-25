@@ -1,0 +1,21 @@
+# Chapter 1: What is Programming?
+
+Welcome, Little Programmer! 🚀
+
+Have you ever wondered how a robot knows what to do? Or how a video game knows when you jump?
+The secret code is called **Programming**.
+
+Think of programming like giving a recipe to a chef. 
+The chef (the computer) doesn't know what to cook until you give it a list of steps.
+
+### What is Python?
+Python is a special language used to talk to computers. It's like English, but simplified so even a robot can understand it!
+
+In this chapter, we will make our first robot friend, **Robo-Pal**, say hello!
+
+---
+### How to run the code:
+1. Open your terminal or console.
+2. Go to this folder.
+3. Type: `python robot_says_hello.py`
+4. Watch Robo-Pal wake up!

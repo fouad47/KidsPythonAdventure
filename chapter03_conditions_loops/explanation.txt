@@ -1,0 +1,23 @@
+# Chapter 3: Conditions and Loops
+
+Hello, Brave Adventurer! 🛡️
+
+Now that our computer knows how to remember things (Variables), let's teach it how to make **Decisions** and do things **Over and Over**.
+
+### 1. Decisions (if / else)
+Imagine you are at a magic door. 
+- **If** you have a key, the door opens.
+- **Else** (if you don't), the door stays locked.
+
+In Python, we use `if` and `else` to make these choices.
+
+### 2. Loops (for / while)
+Imagine Robo-Pal needs to jump 10 times. Instead of writing "jump" 10 times, we can use a **Loop**.
+- A `for` loop is like saying: "Jump 10 times, then stop."
+- A `while` loop is like saying: "Keep jumping as long as you are happy."
+
+Let's see this in action!
+
+---
+### How to run the code:
+Type: `python game_logic.py`

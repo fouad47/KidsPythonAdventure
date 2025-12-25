@@ -1,0 +1,72 @@
+# Kids Python Adventure Task List
+
+- [x] Project Setup
+    - [x] Create folder structure
+    - [x] Create README.md with project overview
+- [x] Chapter 1: What is Programming?
+    - [x] Introduction explanation
+    - [x] Simple hello world robot
+- [x] Chapter 2: Variables and Data Types
+    - [x] Explanation with game scores
+    - [x] Code examples for int, float, string, bool
+- [x] Chapter 3: Conditions and Loops
+    - [x] Explanation with game lives
+    - [x] if/else, for, while loops
+- [x] Chapter 4: User Input
+    - [x] Explanation of computer listening
+    - [x] input() examples with name, age, scores
+- [x] Chapter 5: Class and Object
+    - [x] Blueprint vs Toy Car explanation
+    - [x] Code examples
+- [x] Chapter 6: Encapsulation
+    - [x] Secret box explanation
+    - [x] Private variables and getters/setters
+- [x] Chapter 7: Inheritance
+    - [x] Parent and Child (Animal/Dog) explanation
+    - [x] Code examples
+- [x] Chapter 8: Polymorphism
+    - [x] Toy button explanation
+    - [x] Different behavior for same method
+- [x] Chapter 9: Abstraction
+    - [x] Shape explanation
+    - [x] Abstract base classes
+- [x] Chapter 10: Interface like behavior
+    - [x] Game controller rules
+    - [x] Code examples
+- [x] Chapter 11: Static and Constants
+    - [x] School name explanation
+    - [x] Class variables and constants
+- [x] Chapter 12: Exception Handling
+    - [x] Polite mistake handling
+    - [x] try/except blocks
+- [x] Chapter 13: Collections
+    - [x] Toy box (list, dict, set) explanation
+    - [x] Code examples
+- [x] Chapter 14: File Handling
+    - [x] Save/Read game scores explanation
+    - [x] Code examples
+- [x] Chapter 15: Enum Like Behavior
+    - [x] Game levels explanation
+    - [x] Enum module usage
+- [x] Chapter 16: Generics Like Idea
+    - [x] Magic flexible boxes explanation
+    - [x] typing module usage
+- [x] Chapter 17: Multithreading
+    - [x] Music and Movement explanation
+    - [x] threading module usage
+- [x] Chapter 18: Lambda and Streams
+    - [x] Short smart code explanation
+    - [x] lambda, map, filter usage
+- [x] Chapter 19: Test Automation Basics
+    - [x] Robot checking homework explanation
+    - [x] Simple test cases with if-checks
+- [x] Chapter 20: Mini Project
+    - [x] Robot School Management / Mini Game
+    - [x] Integrated OOP, Collections, Files, Exceptions, Tests
+- [x] Final Review and Documentation
+    - [x] Create README.md
+    - [x] Create walkthrough.md
+    - [x] Verify all chapters run correctly
+    - [x] Copy documentation to project folder
+    - [x] Setup GitHub Actions CI
+    - [x] Verify CI locally
